@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: roleplay
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn web_roleplay:app --bind 0.0.0.0:$PORT --workers 1 --threads 8 --timeout 0
+    healthCheckPath: /api/session
+    envVars:
+      - key: DAPI
+        sync: false

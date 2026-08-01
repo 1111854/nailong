@@ -1,0 +1,7 @@
+# 云端部署版 .gitignore —— 运行期敏感/临时文件永不入库
+users.json
+secret.key
+*.log
+.env
+__pycache__/
+*.pyc
